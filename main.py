@@ -28,7 +28,8 @@ def projects():
     projects: list[dict] = [
         {"project_name": "Blogging-Platform-API", "description" : "A simple blogging platform API built using FastAPI and SQLAlchemy", "github_link": "https://github.com/rhen-ren/Blogging-Platform-API", "tags": ["RestAPI", "CRUD"]},
         {"project_name": "Todo-List-API", "github_link": "https://github.com/rhen-ren/Todo-List-API", "description": "A simple Todo API built with FastAPI and SQLAlchemy", "tags": ["RestAPI","CRUD", "ORM", "Auth"]},
-        {"project_name": "Restaurant-Kiosk-POS", "github_link" : "https://github.com/rhen-ren/restaurant-kiosk-pos", "description": "A Full-Stack Restaurant Self-Service Ordering Kiosk & Administrative POS Management Platform", "tags": ["Full-Stack", "CRUD", "RestAPI", "ORM", "AUT"]}
+        {"project_name": "Restaurant-Kiosk-POS", "github_link" : "https://github.com/rhen-ren/restaurant-kiosk-pos", "description": "A Full-Stack Restaurant Self-Service Ordering Kiosk & Administrative POS Management Platform", "tags": ["Full-Stack", "CRUD", "RestAPI", "ORM", "Auth"]},
+        {"project_name" : "Health-Center-Inventory-Management-System", "github_link" : "https://github.com/rhen-ren/mega-hc-inventory-management-system-backend", "description" : "", "tags" : ["RestAPI", "CRUD", "ORM", "Auth", "Pagination"]}
     ]
 
     return projects
